@@ -1,0 +1,5 @@
+/* Cleaned up App.css to avoid conflicts with global styles */
+#root {
+  width: 100%;
+  margin: 0;
+}
